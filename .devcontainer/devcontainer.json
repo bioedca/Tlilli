@@ -22,7 +22,7 @@
     // in Cargo.toml (`rust-version`) is the current stable release (D-031). The components are
     // the feature's defaults, spelled out: rustfmt and clippy for the CI checks, rust-analyzer
     // and rust-src for the editor.
-    "ghcr.io/devcontainers/features/rust:1.6.0": {
+    "ghcr.io/devcontainers/features/rust:1.6.1": {
       "version": "latest",
       "profile": "minimal",
       "components": "rustfmt,clippy,rust-analyzer,rust-src"
@@ -37,7 +37,7 @@
     // process started from a terminal appears there, including the Tauri window. The password
     // is the feature's default; the port is only reachable through the forwarded, authenticated
     // tunnel.
-    "ghcr.io/devcontainers/features/desktop-lite:1.2.10": {
+    "ghcr.io/devcontainers/features/desktop-lite:1.2.11": {
       "password": "vscode",
       "webPort": "6080",
       "vncPort": "5901"
